@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>My data — QA Skills Assessment</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d4ed8' stroke-width='2'%3E%3Cpolygon points='12 2 22 9 18 21 6 21 2 9'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/app.css">
+  <script src="/js/scoring.js" defer></script>
+  <script src="/js/common.js" defer></script>
+  <script src="/js/radar.js" defer></script>
+  <script src="/js/results.js" defer></script>
+  <script src="/js/my-data.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 22 9 18 21 6 21 2 9"/><polygon points="12 7 17 10.5 15 16 9 16 7 10.5"/></svg>
+        <span>QA Skills Assessment</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="/">Assessment</a>
+        <a href="/my-data" aria-current="page">My data</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <p class="eyebrow">Your rights under PDPA 2010</p>
+      <h1>Access or withdraw my response</h1>
+      <p class="muted">Enter the receipt code you received after submitting. You can view your saved answers, download them, or permanently delete them. <span lang="ms">Masukkan kod resit anda untuk melihat, memuat turun atau memadam jawapan anda.</span></p>
+    </section>
+
+    <section class="card stack" aria-labelledby="lookup-h">
+      <h2 id="lookup-h">Receipt code</h2>
+      <form id="lookup-form" class="stack" novalidate>
+        <div class="field">
+          <label for="receipt">Receipt code <span lang="ms" class="muted">/ Kod resit</span></label>
+          <input id="receipt" name="receipt" type="password" autocomplete="off" spellcheck="false" aria-describedby="receipt-hint receipt-err" required>
+          <p class="hint" id="receipt-hint">22 characters, shown once after you saved your answers. It is hidden as you type.</p>
+          <p class="error" id="receipt-err" hidden></p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="submit" id="view-btn">View my response</button>
+          <button class="btn btn-danger" type="button" id="delete-btn">Withdraw and delete</button>
+        </div>
+      </form>
+      <div id="status" aria-live="polite"></div>
+    </section>
+
+    <div id="result" class="stack"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>Lost your code? We cannot recover it because responses are anonymous. Saved responses are deleted automatically when the retention period ends.</span>
+      <span><a href="/privacy">Privacy Notice</a></span>
+    </div>
+  </footer>
+</body>
+</html>

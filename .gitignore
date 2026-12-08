@@ -1,0 +1,23 @@
+node_modules/
+data/*.db
+data/*.db-*
+.env
+.env.*
+
+# Logs & temp files
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.swp
+tmp/
+temp/
+coverage/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

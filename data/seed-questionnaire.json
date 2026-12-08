@@ -1,0 +1,1360 @@
+{
+  "title": "QA Skills Self-Assessment",
+  "introduction": "Rate yourself against each QA skill using the five proficiency levels. Choose the statement that best describes what you consistently do today. Select \"Not applicable\" if a skill is outside your current role.",
+  "scale": [
+    {
+      "value": 1,
+      "label": "Basic",
+      "description": "Early stage of getting to know and discover Software QA Engineering fields in their career. The person has foundational understanding of testing concepts, methodologies, and tools. They will mostly be contributing to manual testing, identifies and logging defects and basic automation test scripting. The person also gets involved in contributing to test plans mostly on their own individual contributions. In this level there are expected to be guided and under supervision."
+    },
+    {
+      "value": 2,
+      "label": "Intermediate",
+      "description": "In this stage, the person has gained proficiency in software testing fundamentals. The person can independently create and execute manual test cases, contributing to test planning and identify defect effectively. On automation testing end, they have understanding on tools and involved in basic automation tasks beyond test scripting. The person also shows more capabilities to handle broader range type of testing and increasingly independence."
+    },
+    {
+      "value": 3,
+      "label": "Proficient",
+      "description": "As the person getting more senior, the person is more proficient in all aspects of testing at this stage. The person can create more comprehensive test plans, design and execute more complex test cases and effectively track and manage defects. The person can significantly and actively contribute to testing process activities. At this stage to, the person shows the capabilities of mentoring junior team members."
+    },
+    {
+      "value": 4,
+      "label": "Advanced",
+      "description": "In the advance stage, the person has advanced testing expertise and leadership capabilities. The person also should also excel in strategic test planning, complex automated testing and comprehensive regression testing. The person can identify and address any bottlenecks and involved / suggest improvement on testing processes. At this stage, the person shows leadership in mentoring teams and contributing to team strategy."
+    },
+    {
+      "value": 5,
+      "label": "Expert",
+      "description": "The person would be a seasoned professional with extensive experience in software QA processes and software development in general. They have mastered of testing concepts, methodologies and tools. The person should also has become a subject matter expert in any of the testing type (performance, usability, security). The person should also demonstrate leadership skills in guiding the team, setting high standards for quality, quality advocates and contributing to the overall success of the project. The person also should also engage in strategic and decision-making and mentorship of the team."
+    }
+  ],
+  "domains": [
+    {
+      "id": "software-testing",
+      "name": "Software Testing",
+      "description": "Software Testing is the ability to evaluate software quality through systematic verification and validation activities, ensuring that applications function correctly, meet business requirements, provide a positive user experience, and deliver value with minimal defects.",
+      "weight": 1,
+      "roleLabels": [
+        "Fresh Graduate / Entry-Level",
+        "Junior-Level",
+        "Senior-Level",
+        "Team Lead",
+        "Principal / QA Architect"
+      ],
+      "questions": [
+        {
+          "id": "software-testing.testing-fundamentals",
+          "skill": "Testing Fundamentals",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands SDLC, STLC, testing types and defect lifecycle.",
+            "Applies testing principles independently.",
+            "Selects appropriate testing approaches based on project needs.",
+            "Establishes testing best practices across teams.",
+            "Defines organizational testing standards and methodology."
+          ]
+        },
+        {
+          "id": "software-testing.test-planning",
+          "skill": "Test Planning",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Participates in test planning activities.",
+            "Creates test plans for assigned features.",
+            "Owns and maintains comprehensive test strategies.",
+            "Defines project-level testing strategy and risk coverage.",
+            "Establishes organizational test planning frameworks."
+          ]
+        },
+        {
+          "id": "software-testing.manual-testing",
+          "skill": "Manual Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Executes test cases accurately.",
+            "Independently designs and executes test scenarios.",
+            "Performs exploratory and risk-based testing.",
+            "Optimizes manual testing practices and coverage.",
+            "Defines manual testing standards and effectiveness metrics."
+          ]
+        },
+        {
+          "id": "software-testing.automated-testing",
+          "skill": "Automated Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands automation concepts and executes existing scripts.",
+            "Creates and maintains automation scripts.",
+            "Designs scalable automated test solutions.",
+            "Defines automation strategy and framework adoption.",
+            "Establishes enterprise automation standards."
+          ]
+        },
+        {
+          "id": "software-testing.functional-testing",
+          "skill": "Functional Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Verifies software against defined requirements.",
+            "Identifies functional defects independently.",
+            "Validates complex business processes and integrations.",
+            "Leads functional quality assurance efforts.",
+            "Defines functional testing strategy across products."
+          ]
+        },
+        {
+          "id": "software-testing.regression-testing",
+          "skill": "Regression Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Executes regression suites.",
+            "Maintains regression coverage.",
+            "Optimizes and expands regression testing using risk analysis.",
+            "Defines regression strategy and release readiness criteria.",
+            "Establishes enterprise regression management practices."
+          ]
+        },
+        {
+          "id": "software-testing.defect-management",
+          "skill": "Defect Management",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Identifies, documents and tracks defects.",
+            "Performs effective defect triage and communication.",
+            "Analyzes defect trends and root causes.",
+            "Drives defect management processes and quality improvements.",
+            "Defines defect prevention strategy and quality governance."
+          ]
+        },
+        {
+          "id": "software-testing.cross-browser-testing",
+          "skill": "Cross-Browser Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands browser compatibility concepts.",
+            "Validates functionality across supported browsers.",
+            "Identifies browser-specific issues and risks.",
+            "Establishes browser compatibility testing practices.",
+            "Defines organizational compatibility standards."
+          ]
+        },
+        {
+          "id": "software-testing.api-testing",
+          "skill": "API Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands API concepts and executes API tests.",
+            "Creates API test scenarios and validations.",
+            "Designs comprehensive API test strategies.",
+            "Leads API quality initiatives and service validation practices.",
+            "Defines API testing frameworks and governance."
+          ]
+        },
+        {
+          "id": "software-testing.database-testing",
+          "skill": "Database Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Validates data creation and retrieval.",
+            "Performs data validation and integrity checks.",
+            "Designs comprehensive database testing strategies.",
+            "Leads data quality assurance practices.",
+            "Establishes enterprise data quality standards."
+          ]
+        },
+        {
+          "id": "software-testing.performance-testing",
+          "skill": "Performance Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands performance testing concepts.",
+            "Executes basic load and performance tests.",
+            "Identifies bottlenecks and analyzes performance risks.",
+            "Leads performance testing initiatives and tuning recommendations.",
+            "Defines performance engineering strategy and standards."
+          ]
+        },
+        {
+          "id": "software-testing.usability-testing",
+          "skill": "Usability Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands usability principles.",
+            "Conducts usability evaluations and captures feedback.",
+            "Recommends improvements based on user experience findings.",
+            "Establishes usability testing practices.",
+            "Defines user experience quality standards."
+          ]
+        },
+        {
+          "id": "software-testing.mobile-application-testing",
+          "skill": "Mobile Application Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands mobile testing fundamentals.",
+            "Tests mobile applications across devices and OS versions.",
+            "Designs comprehensive mobile testing strategies.",
+            "Establishes mobile quality practices and standards.",
+            "Defines enterprise mobile testing strategy."
+          ]
+        },
+        {
+          "id": "software-testing.accessibility-testing",
+          "skill": "Accessibility Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands accessibility concepts and WCAG fundamentals.",
+            "Performs accessibility validation and defect reporting.",
+            "Identifies accessibility risks and recommends improvements.",
+            "Establishes accessibility testing processes.",
+            "Defines accessibility standards and governance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-management",
+      "name": "Project Management",
+      "description": "Project Management is the ability to effectively plan, coordinate, communicate, prioritize, and manage quality activities within Agile and traditional project environments to ensure successful delivery of software products.",
+      "weight": 1,
+      "roleLabels": [
+        "Fresh Graduate / Entry-Level",
+        "Junior-Level",
+        "Senior-Level",
+        "Team Lead",
+        "QA Manager / Principal QA"
+      ],
+      "questions": [
+        {
+          "id": "project-management.agile-scrum",
+          "skill": "Agile / Scrum",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands Agile and Scrum concepts and ceremonies.",
+            "Actively participates and contributes in Agile teams.",
+            "Adapts testing strategies to support Agile delivery.",
+            "Leads Agile practices and promotes continuous improvement.",
+            "Defines Agile quality practices and drives organizational Agile maturity."
+          ]
+        },
+        {
+          "id": "project-management.participation-in-sprint-planning",
+          "skill": "Participation in Sprint Planning",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Participates in sprint planning discussions.",
+            "Contributes effort estimation and testing considerations.",
+            "Influences sprint scope through quality and risk assessment.",
+            "Facilitates sprint planning and alignment activities.",
+            "Establishes planning standards and quality-focused delivery frameworks."
+          ]
+        },
+        {
+          "id": "project-management.adaptation-to-agile-principles",
+          "skill": "Adaptation to Agile Principles",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands Agile values and principles.",
+            "Applies Agile principles in daily work.",
+            "Advocates and promotes Agile ways of working.",
+            "Coaches teams in Agile best practices.",
+            "Drives Agile transformation and organizational adoption."
+          ]
+        },
+        {
+          "id": "project-management.backlog-refinement",
+          "skill": "Backlog Refinement",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Participates in backlog refinement sessions.",
+            "Reviews requirements and identifies testing needs.",
+            "Proactively identifies gaps, risks and acceptance criteria improvements.",
+            "Facilitates refinement sessions ensuring quality readiness.",
+            "Defines backlog quality standards and refinement practices."
+          ]
+        },
+        {
+          "id": "project-management.efficient-use-of-agile-tools",
+          "skill": "Efficient Use of Agile Tools",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses Agile tools for basic task management.",
+            "Effectively manages work items and testing activities using Agile tools.",
+            "Optimizes workflows, dashboards and reporting.",
+            "Establishes team usage standards and reporting practices.",
+            "Defines enterprise Agile tooling strategy and governance."
+          ]
+        },
+        {
+          "id": "project-management.continuous-improvement-in-agile-processes",
+          "skill": "Continuous Improvement in Agile Processes",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Identifies improvement opportunities.",
+            "Contributes improvement suggestions to retrospectives.",
+            "Leads improvement initiatives and tracks outcomes.",
+            "Drives continuous improvement culture across teams.",
+            "Establishes organizational quality improvement frameworks."
+          ]
+        },
+        {
+          "id": "project-management.collaboration-in-scrum-meetings",
+          "skill": "Collaboration in Scrum Meetings",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Participates in Scrum ceremonies.",
+            "Effectively communicates testing progress and risks.",
+            "Facilitates productive discussions and team alignment.",
+            "Leads Scrum ceremonies and removes blockers.",
+            "Defines communication standards and collaboration practices across teams."
+          ]
+        },
+        {
+          "id": "project-management.understanding-of-scrum-roles",
+          "skill": "Understanding of Scrum Roles",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands Scrum roles and responsibilities.",
+            "Collaborates effectively with Product Owners, Scrum Masters and Developers.",
+            "Helps align stakeholders and promotes role accountability.",
+            "Coaches team members on Scrum responsibilities.",
+            "Drives effective Agile governance and role maturity."
+          ]
+        },
+        {
+          "id": "project-management.risk-management-in-agile-projects",
+          "skill": "Risk Management in Agile Projects",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Identifies obvious risks and dependencies.",
+            "Communicates project and testing risks proactively.",
+            "Assesses impact and mitigation strategies for project risks.",
+            "Leads risk management activities and decision-making.",
+            "Defines risk management frameworks and quality governance practices."
+          ]
+        },
+        {
+          "id": "project-management.adherence-to-project-timelines",
+          "skill": "Adherence to Project Timelines",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Completes assigned tasks within agreed timelines.",
+            "Consistently meets commitments and sprint objectives.",
+            "Manages testing activities to support timely delivery.",
+            "Balances scope, quality and delivery priorities.",
+            "Defines delivery standards, forecasting models and release governance."
+          ]
+        },
+        {
+          "id": "project-management.communication-in-agile-environments",
+          "skill": "Communication in Agile Environments",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Communicates effectively within the team.",
+            "Shares progress, issues and risks clearly.",
+            "Influences stakeholders through effective communication and negotiation.",
+            "Leads communication across multiple teams and stakeholders.",
+            "Establishes communication frameworks and stakeholder engagement strategies."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analytical",
+      "name": "Analytical & Problem Solving",
+      "description": "Analytical & Problem Solving is the ability to identify, investigate, analyze, and resolve quality-related issues through logical reasoning, data-driven decision-making, risk assessment, and continuous improvement practices.",
+      "weight": 1,
+      "roleLabels": [
+        "Fresh Graduate / Entry-Level",
+        "Junior-Level",
+        "Senior-Level",
+        "Team Lead",
+        "Principal QA / QA Architect"
+      ],
+      "questions": [
+        {
+          "id": "analytical.analytical-skills",
+          "skill": "Analytical Skills",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic analytical techniques and identifies straightforward issues.",
+            "Applies analytical thinking to investigate defects and testing challenges.",
+            "Analyzes complex systems, requirements, and testing outcomes to identify patterns and risks.",
+            "Leads analytical decision-making across projects and teams.",
+            "Establishes analytical frameworks and drives data-driven quality strategies."
+          ]
+        },
+        {
+          "id": "analytical.root-cause-analysis",
+          "skill": "Root Cause Analysis",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands root cause analysis concepts and participates in investigations.",
+            "Identifies root causes for common defects and testing issues.",
+            "Conducts comprehensive root cause analysis for complex production and quality incidents.",
+            "Leads RCA sessions and drives corrective actions across teams.",
+            "Defines RCA standards and defect prevention strategies across the organization."
+          ]
+        },
+        {
+          "id": "analytical.issue-prioritization",
+          "skill": "Issue Prioritization",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands severity, priority, and business impact concepts.",
+            "Prioritizes defects and testing activities based on impact and urgency.",
+            "Balances business, technical, and quality risks to prioritize work effectively.",
+            "Establishes prioritization frameworks and guides release decisions.",
+            "Defines organizational risk and prioritization models."
+          ]
+        },
+        {
+          "id": "analytical.proactive-issue-identification",
+          "skill": "Proactive Issue Identification",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Identifies obvious risks and quality concerns during testing.",
+            "Proactively identifies issues before release through exploratory and risk-based testing.",
+            "Anticipates quality risks throughout the SDLC and proposes mitigations.",
+            "Establishes proactive quality monitoring and risk assessment practices.",
+            "Drives enterprise-wide quality risk management and prevention strategies."
+          ]
+        },
+        {
+          "id": "analytical.problem-solving-strategies",
+          "skill": "Problem-Solving Strategies",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Applies basic problem-solving techniques with guidance.",
+            "Solves routine testing and quality issues independently.",
+            "Develops structured approaches for complex technical and quality challenges.",
+            "Leads problem-solving initiatives involving multiple stakeholders and teams.",
+            "Establishes organizational problem-solving methodologies and best practices."
+          ]
+        },
+        {
+          "id": "analytical.collaborative-problem-solving",
+          "skill": "Collaborative Problem Solving",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Participates in discussions to resolve issues.",
+            "Works effectively with developers, product owners, and stakeholders to solve problems.",
+            "Leads collaborative investigations and cross-functional resolution efforts.",
+            "Facilitates complex problem-solving across teams and departments.",
+            "Establishes a culture of collaborative decision-making and continuous improvement."
+          ]
+        },
+        {
+          "id": "analytical.adaptability-in-problem-solving",
+          "skill": "Adaptability in Problem Solving",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Adapts to changing priorities with guidance.",
+            "Adjusts testing approaches based on project needs and feedback.",
+            "Quickly adapts strategies to address evolving technical and business challenges.",
+            "Guides teams through uncertainty and changing requirements.",
+            "Drives organizational agility and adaptive quality practices."
+          ]
+        },
+        {
+          "id": "analytical.documentation-of-solutions",
+          "skill": "Documentation of Solutions",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Documents findings, defects, and resolutions clearly.",
+            "Produces structured documentation for testing outcomes and solutions.",
+            "Creates comprehensive documentation for complex investigations and resolutions.",
+            "Establishes documentation standards and knowledge-sharing practices.",
+            "Defines organizational knowledge management and documentation frameworks."
+          ]
+        },
+        {
+          "id": "analytical.continuous-improvement",
+          "skill": "Continuous Improvement",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands continuous improvement concepts and participates in retrospectives.",
+            "Contributes improvement ideas and implements agreed actions.",
+            "Leads quality and process improvement initiatives.",
+            "Drives continuous improvement culture across teams and projects.",
+            "Establishes organizational improvement strategy and quality excellence programs."
+          ]
+        },
+        {
+          "id": "analytical.attention-to-detail",
+          "skill": "Attention to Detail",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Consistently identifies obvious defects and inconsistencies.",
+            "Demonstrates thoroughness in testing execution and defect investigation.",
+            "Ensures comprehensive test coverage and quality validation.",
+            "Establishes quality review practices and high standards for accuracy.",
+            "Defines organizational quality benchmarks and excellence standards."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software-development",
+      "name": "Software Development",
+      "description": "Software Development is the ability to understand code, architecture, system design, version control and delivery practices well enough to assess quality risks and collaborate effectively with developers.",
+      "weight": 1,
+      "roleLabels": [
+        "Fresh Graduate / Entry-Level",
+        "Junior-Level",
+        "Senior-Level",
+        "Team Lead",
+        "Principal QA / QA Architect"
+      ],
+      "questions": [
+        {
+          "id": "software-development.programming-fundamentals",
+          "skill": "Programming Fundamentals",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic programming concepts, data structures, variables, loops and functions.",
+            "Reads and understands application code with guidance.",
+            "Analyzes application logic and identifies quality risks within code.",
+            "Mentors team members on technical problem analysis.",
+            "Recognized technical expert with strong engineering knowledge."
+          ]
+        },
+        {
+          "id": "software-development.code-review-inspection",
+          "skill": "Code Review & Inspection",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands code review objectives and participates in reviews.",
+            "Reviews code for testability, maintainability and quality risks.",
+            "Identifies architectural and implementation concerns impacting quality.",
+            "Leads quality-focused code review practices.",
+            "Defines organization-wide review standards and quality gates."
+          ]
+        },
+        {
+          "id": "software-development.version-control-systems",
+          "skill": "Version Control Systems (Git)",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands source control concepts and basic Git operations.",
+            "Uses branching, merging and pull requests effectively.",
+            "Supports team workflows and resolves merge conflicts confidently.",
+            "Defines repository management and branching strategies.",
+            "Establishes engineering governance and version control standards."
+          ]
+        },
+        {
+          "id": "software-development.software-architecture-understanding",
+          "skill": "Software Architecture Understanding",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic architectural concepts and system components.",
+            "Understands the architecture of applications under test.",
+            "Evaluates architectural impact on testability, scalability and reliability.",
+            "Drives architecture-related quality discussions.",
+            "Defines quality architecture principles across products."
+          ]
+        },
+        {
+          "id": "software-development.system-design-awareness",
+          "skill": "System Design Awareness",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands how services and components interact.",
+            "Understands APIs, databases and service interactions.",
+            "Analyzes distributed system behaviour and integration risks.",
+            "Guides quality practices for complex system designs.",
+            "Influences architectural quality decisions across the organization."
+          ]
+        },
+        {
+          "id": "software-development.deployment-release-fundamentals",
+          "skill": "Deployment & Release Fundamentals",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands deployment concepts and environments.",
+            "Understands release workflows and deployment dependencies.",
+            "Assesses release risks and environment readiness.",
+            "Defines deployment quality checkpoints.",
+            "Establishes release governance standards."
+          ]
+        },
+        {
+          "id": "software-development.database-data-modelling-concepts",
+          "skill": "Database & Data Modelling Concepts",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic database concepts and relationships.",
+            "Reads tables, queries and understands data flows.",
+            "Evaluates data design impacts on quality and testability.",
+            "Guides data quality discussions.",
+            "Defines enterprise data-quality principles."
+          ]
+        },
+        {
+          "id": "software-development.api-service-architecture-understanding",
+          "skill": "API & Service Architecture Understanding",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands REST APIs and service communication concepts.",
+            "Understands API contracts, authentication and integration patterns.",
+            "Evaluates API designs for maintainability and testability.",
+            "Leads service quality reviews.",
+            "Defines API quality standards and governance."
+          ]
+        },
+        {
+          "id": "software-development.debugging-troubleshooting",
+          "skill": "Debugging & Troubleshooting",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses logs and error messages to investigate issues.",
+            "Independently troubleshoots application failures.",
+            "Debugs complex system interactions across services.",
+            "Leads technical investigations and major incident analysis.",
+            "Defines troubleshooting frameworks and best practices."
+          ]
+        },
+        {
+          "id": "software-development.developer-collaboration",
+          "skill": "Developer Collaboration",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Communicates effectively with developers regarding issues.",
+            "Collaborates on defect resolution and root-cause analysis.",
+            "Partners with developers to improve quality throughout SDLC.",
+            "Establishes strong QA-Developer collaboration models.",
+            "Drives engineering culture and quality ownership."
+          ]
+        },
+        {
+          "id": "software-development.technical-documentation",
+          "skill": "Technical Documentation",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands technical documentation and specifications.",
+            "Creates and maintains technical QA documentation.",
+            "Produces system-level technical documentation and diagrams.",
+            "Establishes documentation standards.",
+            "Defines organizational knowledge management strategy."
+          ]
+        },
+        {
+          "id": "software-development.cloud-modern-application-fundamentals",
+          "skill": "Cloud & Modern Application Fundamentals",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic cloud concepts (AWS, Azure, GCP).",
+            "Understands cloud-hosted application environments.",
+            "Evaluates cloud architecture impact on testing and reliability.",
+            "Guides teams on cloud quality considerations.",
+            "Defines cloud quality engineering strategy."
+          ]
+        },
+        {
+          "id": "software-development.microservices-distributed-systems",
+          "skill": "Microservices & Distributed Systems",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands microservices concepts.",
+            "Understands communication patterns between services.",
+            "Identifies risks in distributed systems and event-driven architectures.",
+            "Leads testing strategies for complex distributed ecosystems.",
+            "Defines enterprise quality practices for distributed systems."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software-security",
+      "name": "Software Security",
+      "description": "Software Security is the ability to identify, test and govern security and data-protection risks in applications, from security fundamentals and OWASP threats to DevSecOps and security governance.",
+      "weight": 1,
+      "roleLabels": [
+        "Fresh Graduate / Entry-Level",
+        "Junior-Level",
+        "Senior-Level",
+        "Team Lead",
+        "Principal QA / Security Champion"
+      ],
+      "questions": [
+        {
+          "id": "software-security.security-fundamentals",
+          "skill": "Security Fundamentals",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic security principles and common threats.",
+            "Applies security concepts during testing activities.",
+            "Assesses security risks and recommends mitigations.",
+            "Leads security awareness and secure testing practices.",
+            "Defines organizational security quality standards."
+          ]
+        },
+        {
+          "id": "software-security.cybersecurity-awareness",
+          "skill": "Cybersecurity Awareness",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands common cybersecurity risks.",
+            "Identifies common attack vectors and vulnerabilities.",
+            "Evaluates cybersecurity risks impacting applications.",
+            "Promotes secure development and testing practices.",
+            "Shapes security culture and awareness programs."
+          ]
+        },
+        {
+          "id": "software-security.owasp-top-10",
+          "skill": "OWASP Top 10",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands OWASP Top 10 vulnerabilities.",
+            "Identifies OWASP-related risks during testing.",
+            "Performs targeted testing against OWASP Top 10 threats.",
+            "Establishes OWASP review practices within projects.",
+            "Defines secure application testing standards."
+          ]
+        },
+        {
+          "id": "software-security.security-testing",
+          "skill": "Security Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Executes basic security validation activities.",
+            "Performs authentication, authorization and input validation testing.",
+            "Designs and executes security-focused test scenarios.",
+            "Leads security testing initiatives.",
+            "Defines security testing strategy and governance."
+          ]
+        },
+        {
+          "id": "software-security.vulnerability-assessment",
+          "skill": "Vulnerability Assessment",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands vulnerability assessment concepts.",
+            "Identifies and documents vulnerabilities.",
+            "Assesses severity, exploitability and business impact.",
+            "Leads vulnerability management activities.",
+            "Defines vulnerability management framework."
+          ]
+        },
+        {
+          "id": "software-security.threat-modeling",
+          "skill": "Threat Modeling",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands threat modeling concepts.",
+            "Participates in threat identification activities.",
+            "Performs threat analysis and recommends mitigations.",
+            "Facilitates threat modeling workshops.",
+            "Establishes threat modeling standards."
+          ]
+        },
+        {
+          "id": "software-security.authentication-authorization-testing",
+          "skill": "Authentication & Authorization Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands authentication and role-based access concepts.",
+            "Verifies login, permissions and access controls.",
+            "Identifies authorization weaknesses and privilege escalation risks.",
+            "Establishes access-control testing practices.",
+            "Defines access-control assurance standards."
+          ]
+        },
+        {
+          "id": "software-security.api-security-testing",
+          "skill": "API Security Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands common API security risks.",
+            "Tests API authentication, authorization and input validation controls.",
+            "Assesses APIs against OWASP API Security Top 10.",
+            "Defines API security testing processes.",
+            "Establishes API security quality standards."
+          ]
+        },
+        {
+          "id": "software-security.data-protection-privacy-testing",
+          "skill": "Data Protection & Privacy Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands sensitive data handling requirements.",
+            "Verifies data masking, encryption and privacy controls.",
+            "Assesses compliance with privacy and data protection requirements.",
+            "Leads data protection validation activities.",
+            "Defines organizational data protection assurance standards."
+          ]
+        },
+        {
+          "id": "software-security.secure-coding-awareness",
+          "skill": "Secure Coding Awareness",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands secure coding principles.",
+            "Identifies insecure coding patterns during reviews and testing.",
+            "Reviews applications for secure implementation practices.",
+            "Coaches teams on secure development practices.",
+            "Establishes secure-by-design quality standards."
+          ]
+        },
+        {
+          "id": "software-security.security-testing-tools",
+          "skill": "Security Testing Tools",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands the purpose of security testing tools.",
+            "Uses basic security scanning and analysis tools.",
+            "Interprets findings and recommends corrective actions.",
+            "Defines tool adoption and usage standards.",
+            "Establishes enterprise security-testing ecosystem."
+          ]
+        },
+        {
+          "id": "software-security.security-standards-compliance",
+          "skill": "Security Standards & Compliance",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands common security standards and policies.",
+            "Applies relevant security requirements during testing.",
+            "Assesses compliance against standards and controls.",
+            "Leads compliance-focused quality initiatives.",
+            "Defines security governance and compliance strategy."
+          ]
+        },
+        {
+          "id": "software-security.devsecops-awareness",
+          "skill": "DevSecOps Awareness",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands security within the SDLC.",
+            "Participates in security activities within delivery pipelines.",
+            "Supports integration of security checks into development workflows.",
+            "Drives secure SDLC adoption across teams.",
+            "Defines enterprise DevSecOps strategy."
+          ]
+        },
+        {
+          "id": "software-security.risk-assessment-security-governance",
+          "skill": "Risk Assessment & Security Governance",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands security risk concepts.",
+            "Identifies and communicates security risks.",
+            "Evaluates risks and recommends mitigation plans.",
+            "Leads security risk management and decision-making.",
+            "Defines organizational security governance framework."
+          ]
+        },
+        {
+          "id": "software-security.security-incident-analysis",
+          "skill": "Security Incident Analysis",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands security incident processes.",
+            "Supports investigation of security-related defects.",
+            "Analyzes incidents and identifies root causes.",
+            "Leads post-incident reviews and remediation plans.",
+            "Establishes incident prevention and response improvement strategies."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-readiness",
+      "name": "AI Readiness",
+      "description": "AI Readiness is the ability to apply AI tools responsibly across testing activities, validate AI outputs, manage AI risks and drive AI-enabled improvement in Quality Engineering.",
+      "weight": 1,
+      "roleLabels": [
+        "Fresh Graduate / Entry-Level",
+        "Junior-Level",
+        "Senior-Level",
+        "Team Lead",
+        "Principal QA / QA Manager"
+      ],
+      "questions": [
+        {
+          "id": "ai-readiness.ai-fundamentals",
+          "skill": "AI Fundamentals",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic AI, Generative AI, LLMs and common AI terminology.",
+            "Explains AI capabilities, limitations and common use cases in QA.",
+            "Evaluates AI solutions and identifies suitable testing applications.",
+            "Leads AI adoption discussions and recommendations.",
+            "Defines organizational AI vision and quality strategy."
+          ]
+        },
+        {
+          "id": "ai-readiness.prompt-engineering",
+          "skill": "Prompt Engineering",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses simple prompts to obtain useful results.",
+            "Creates structured prompts for testing activities.",
+            "Develops reusable prompt libraries and optimization techniques.",
+            "Establishes prompt engineering best practices.",
+            "Defines organization-wide prompt standards and governance."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-assisted-test-design",
+          "skill": "AI-Assisted Test Design",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to generate basic test cases and scenarios.",
+            "Uses AI to improve test coverage, edge cases and test data creation.",
+            "Optimizes and validates AI-generated test assets.",
+            "Establishes AI-assisted test design practices.",
+            "Defines AI-driven testing methodologies."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-assisted-analysis",
+          "skill": "AI-Assisted Analysis",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to understand requirements and defects.",
+            "Uses AI to identify gaps, risks and inconsistencies.",
+            "Uses AI to perform impact analysis and trend identification.",
+            "Establishes AI-driven analysis practices.",
+            "Defines AI-enabled quality intelligence strategy."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-assisted-automation",
+          "skill": "AI-Assisted Automation",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to understand generated scripts and automation concepts.",
+            "Modifies AI-generated automation code and test assets.",
+            "Leverages AI to accelerate framework development and maintenance.",
+            "Defines AI-assisted automation practices.",
+            "Drives enterprise AI-powered automation strategy."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-assisted-defect-management",
+          "skill": "AI-Assisted Defect Management",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to understand defects and error messages.",
+            "Uses AI to improve defect reporting and RCA activities.",
+            "Uses AI for defect clustering, trend analysis and predictive insights.",
+            "Establishes AI-supported defect management processes.",
+            "Defines AI-driven quality assurance strategy."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-assisted-reporting-insights",
+          "skill": "AI-Assisted Reporting & Insights",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to summarize testing activities.",
+            "Produces AI-assisted quality and execution reports.",
+            "Generates actionable quality insights using AI.",
+            "Defines AI-driven reporting standards and dashboards.",
+            "Establishes executive quality intelligence frameworks."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-tool-proficiency",
+          "skill": "AI Tool Proficiency",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses approved AI tools effectively with guidance.",
+            "Selects appropriate AI tools for testing activities.",
+            "Evaluates and recommends AI tools based on business value.",
+            "Defines team AI tooling standards.",
+            "Owns enterprise AI tooling strategy and governance."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-validation-verification",
+          "skill": "AI Validation & Verification",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands that AI outputs may be incorrect.",
+            "Validates AI-generated outputs before use.",
+            "Establishes validation approaches to detect inaccuracies and hallucinations.",
+            "Defines AI quality assurance processes.",
+            "Establishes AI validation governance and standards."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-governance-responsible-ai",
+          "skill": "AI Governance & Responsible AI",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands privacy, confidentiality and responsible AI usage.",
+            "Applies organizational AI policies and security requirements.",
+            "Evaluates risks including bias, hallucinations and data exposure.",
+            "Establishes responsible AI practices and controls.",
+            "Defines AI governance, compliance and risk management framework."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-risk-assessment",
+          "skill": "AI Risk Assessment",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands common AI-related risks.",
+            "Identifies AI risks in testing and delivery processes.",
+            "Evaluates AI risks and recommends mitigation actions.",
+            "Leads AI risk reviews and governance activities.",
+            "Defines enterprise AI risk management strategy."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-productivity-workflow-optimization",
+          "skill": "AI Productivity & Workflow Optimization",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to improve personal productivity.",
+            "Uses AI to streamline testing activities and documentation.",
+            "Optimizes team workflows through AI adoption.",
+            "Establishes AI-enabled ways of working.",
+            "Drives organization-wide productivity transformation."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-innovation-continuous-improvement",
+          "skill": "AI Innovation & Continuous Improvement",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Explores AI use cases relevant to QA.",
+            "Suggests AI improvements to quality processes.",
+            "Leads AI experimentation and improvement initiatives.",
+            "Drives AI-enabled quality transformation.",
+            "Defines innovation roadmap for AI-enabled Quality Engineering."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-assisted-knowledge-management",
+          "skill": "AI-Assisted Knowledge Management",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to learn technologies and testing concepts.",
+            "Uses AI to organize and retrieve project knowledge.",
+            "Creates reusable AI knowledge assets and repositories.",
+            "Establishes knowledge-sharing practices using AI.",
+            "Defines AI-powered organizational knowledge strategy."
+          ]
+        },
+        {
+          "id": "ai-readiness.ai-strategy-transformation",
+          "skill": "AI Strategy & Transformation",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands business applications of AI.",
+            "Recognizes opportunities for AI adoption within QA.",
+            "Evaluates ROI and value of AI initiatives.",
+            "Develops team-level AI adoption roadmap.",
+            "Defines organization-wide AI transformation strategy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qe-automation",
+      "name": "Quality Engineering & Automation",
+      "description": "Quality Engineering & Automation is the ability to build and govern automation, quality gates, observability, test data and environments, and to embed quality across the delivery lifecycle.",
+      "weight": 1,
+      "roleLabels": [
+        "Fresh Graduate / Entry-Level",
+        "Junior-Level",
+        "Senior-Level",
+        "Team Lead",
+        "Principal QA / Quality Architect"
+      ],
+      "questions": [
+        {
+          "id": "qe-automation.automation-strategy-coverage",
+          "skill": "Automation Strategy & Coverage",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands automation concepts and coverage objectives.",
+            "Contributes automated test cases for assigned features.",
+            "Defines automation scope and coverage based on risk.",
+            "Establishes automation strategy across projects.",
+            "Defines enterprise automation roadmap and standards."
+          ]
+        },
+        {
+          "id": "qe-automation.automation-framework-ownership",
+          "skill": "Automation Framework Ownership",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands framework structure and usage.",
+            "Maintains and improves existing framework components.",
+            "Enhances framework scalability, reusability and maintainability.",
+            "Leads framework evolution and governance.",
+            "Defines organizational framework standards and architecture."
+          ]
+        },
+        {
+          "id": "qe-automation.test-data-management",
+          "skill": "Test Data Management",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses existing test data.",
+            "Creates and maintains test data for testing activities.",
+            "Designs reusable and scalable test data strategies.",
+            "Establishes test data management standards.",
+            "Defines enterprise test data governance and compliance."
+          ]
+        },
+        {
+          "id": "qe-automation.quality-gates-release-readiness",
+          "skill": "Quality Gates & Release Readiness",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands release criteria and quality checkpoints.",
+            "Participates in release validation activities.",
+            "Defines release readiness criteria and quality gates.",
+            "Governs release quality decisions.",
+            "Establishes enterprise release governance standards."
+          ]
+        },
+        {
+          "id": "qe-automation.risk-based-testing",
+          "skill": "Risk-Based Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands testing risks and priorities.",
+            "Prioritizes testing activities based on business impact.",
+            "Leads risk assessments and test prioritization.",
+            "Establishes risk-based testing practices.",
+            "Defines enterprise quality risk framework."
+          ]
+        },
+        {
+          "id": "qe-automation.shift-left-quality-engineering",
+          "skill": "Shift-Left Quality Engineering",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Participates in requirement and design reviews.",
+            "Identifies quality risks during backlog refinement and planning.",
+            "Drives quality-focused discussions early in the SDLC.",
+            "Embeds shift-left practices across teams.",
+            "Establishes organization-wide shift-left culture."
+          ]
+        },
+        {
+          "id": "qe-automation.shift-right-quality-engineering",
+          "skill": "Shift-Right Quality Engineering",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands production validation concepts.",
+            "Participates in smoke testing and production verification.",
+            "Uses production metrics and incidents to improve testing.",
+            "Establishes shift-right validation practices.",
+            "Defines enterprise quality feedback loops."
+          ]
+        },
+        {
+          "id": "qe-automation.observability-monitoring",
+          "skill": "Observability & Monitoring",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands logs, metrics and monitoring fundamentals.",
+            "Uses monitoring tools to investigate defects and failures.",
+            "Utilizes telemetry and observability data to improve quality.",
+            "Defines observability requirements for quality assurance.",
+            "Establishes organizational quality intelligence strategy."
+          ]
+        },
+        {
+          "id": "qe-automation.service-virtualization-mocking",
+          "skill": "Service Virtualization & Mocking",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses available mocks and test environments.",
+            "Creates basic stubs, mocks and simulated services.",
+            "Designs service virtualization solutions for testing.",
+            "Establishes virtualization practices for teams.",
+            "Defines enterprise service virtualization strategy."
+          ]
+        },
+        {
+          "id": "qe-automation.non-functional-testing",
+          "skill": "Non-Functional Testing",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands performance, scalability and reliability concepts.",
+            "Executes non-functional test scenarios.",
+            "Leads performance, reliability and resilience testing activities.",
+            "Establishes non-functional testing standards.",
+            "Defines enterprise non-functional quality strategy."
+          ]
+        },
+        {
+          "id": "qe-automation.quality-metrics-reporting",
+          "skill": "Quality Metrics & Reporting",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands basic QA metrics and reports.",
+            "Produces routine quality reports.",
+            "Defines meaningful quality KPIs and trend analysis.",
+            "Drives quality improvements using metrics.",
+            "Defines executive-level quality measurement frameworks."
+          ]
+        },
+        {
+          "id": "qe-automation.defect-prevention-quality-advocacy",
+          "skill": "Defect Prevention & Quality Advocacy",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands defect prevention concepts.",
+            "Contributes suggestions to reduce recurring issues.",
+            "Drives root cause elimination and preventive actions.",
+            "Champions quality culture across teams.",
+            "Establishes organizational quality excellence programs."
+          ]
+        },
+        {
+          "id": "qe-automation.continuous-improvement",
+          "skill": "Continuous Improvement",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Participates in retrospectives and improvement discussions.",
+            "Implements agreed improvement actions.",
+            "Leads process and quality improvement initiatives.",
+            "Drives continuous improvement culture.",
+            "Establishes enterprise quality transformation strategy."
+          ]
+        },
+        {
+          "id": "qe-automation.ai-assisted-quality-engineering",
+          "skill": "AI-Assisted Quality Engineering",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Uses AI to assist testing and analysis activities.",
+            "Uses AI to improve productivity and test generation.",
+            "Integrates AI into quality workflows and automation strategies.",
+            "Establishes AI-assisted testing practices.",
+            "Defines AI-enabled Quality Engineering strategy and governance."
+          ]
+        },
+        {
+          "id": "qe-automation.test-environment-management",
+          "skill": "Test Environment Management",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands testing environments and configurations.",
+            "Manages testing environments for assigned activities.",
+            "Coordinates environment readiness and dependency management.",
+            "Establishes environment management standards.",
+            "Defines enterprise test environment strategy."
+          ]
+        },
+        {
+          "id": "qe-automation.quality-engineering-governance",
+          "skill": "Quality Engineering Governance",
+          "weight": 1,
+          "active": true,
+          "levels": [
+            "Understands quality policies and standards.",
+            "Follows defined quality processes and controls.",
+            "Contributes to quality standards and compliance activities.",
+            "Defines project-level quality governance.",
+            "Establishes organizational quality governance framework."
+          ]
+        }
+      ]
+    }
+  ]
+}
